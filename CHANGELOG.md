@@ -16,7 +16,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/), and this
   restore, inert page and reduced-motion support; English, Czech and German labels.
 - Album slugs with a route enhancer in the site set, and the upgrade wizard `msGalleryAlbumSlug` to fill them.
 - Site set `marekskopal/typo3-gallery` with settings for image sizes and lightbox options, and the site set
-  `marekskopal/typo3-gallery-news` for the lightbox on EXT:news detail images.
+  `marekskopal/typo3-gallery-news` for the lightbox on EXT:news detail images, also available as a static
+  template for sites that include EXT:news through a TypoScript record.
 - Album records support start/end time and frontend user groups.
 
 ### Changed

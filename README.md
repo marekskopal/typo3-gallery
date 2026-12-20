@@ -92,6 +92,11 @@ lightbox option of the news detail images, loads the script and its CSS on every
 lightbox site settings to it. The news images are grouped into one gallery; to group them by a
 container instead, add `data-ms-lightbox` to the wrapper in your `Detail/MediaContainer.html`.
 
+If your site includes the TypoScript of EXT:news through a TypoScript record (*Includes* of the
+template) rather than a site set, the site set would load before it and EXT:news would reset the
+lightbox class. Then keep the site set **Gallery** as a site dependency (for its settings) and add the
+static template **Gallery lightbox for news (after EXT:news)** to the record, after the news template.
+
 ## ms-lightbox
 
 The script (`Resources/Public/JavaScript/ms-lightbox.js`, about 14 kB gzipped) and its stylesheet

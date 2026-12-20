@@ -2,3 +2,6 @@ name: marekskopal/typo3-gallery-news
 label: Gallery lightbox for news
 dependencies:
   - marekskopal/typo3-gallery
+optionalDependencies:
+  # Load after the news set, which sets its own lightbox class.
+  - georgringer/news
