@@ -58,4 +58,4 @@ and URLs pass `safeUrl()` (http/https/blob/data:image only) — keep it that way
 - PHP 8.3 syntax, strict types, constructor injection, final readonly where possible.
 - Every user-facing string in XLF (en + cs); lightbox labels live in the `LABELS` table of the script (en, cs, de).
 - Update `CHANGELOG.md` with every change; bump the version in `ext_emconf.php` and `composer.json`
-  (`extra.typo3/cms.version`) for a release — `ter.yml` refuses a tag that does not match `ext_emconf.php`.
+  (`extra.typo3/cms.version`) for a release. The extension is not published to TER (yet).
