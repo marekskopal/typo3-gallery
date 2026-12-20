@@ -1,0 +1,16 @@
+routeEnhancers:
+  MsGallery:
+    type: Extbase
+    extension: MsGallery
+    plugin: Gallery
+    routes:
+      - routePath: '/{album}'
+        _controller: 'Album::show'
+        _arguments:
+          album: album
+    defaultController: 'Album::list'
+    aspects:
+      album:
+        type: PersistedAliasMapper
+        tableName: tx_msgallery_domain_model_album
+        routeFieldName: slug

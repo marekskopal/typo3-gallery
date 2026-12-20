@@ -1,0 +1,26 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers" data-namespace-typo3-fluid="true">
+<f:asset.css identifier="msGallery" href="EXT:ms_gallery/Resources/Public/Css/ms-gallery.css"/>
+
+<f:if condition="{albums}">
+    <f:then>
+        <ul class="ms-gallery-list">
+            <f:for each="{albums}" as="album">
+                <li class="ms-gallery-list__item">
+                    <f:link.action action="show" arguments="{album: album}" class="ms-gallery-list__link">
+                        <f:if condition="{album.cover}">
+                            <f:image class="ms-gallery-list__cover" image="{album.cover}" alt="{album.title}"
+                                     width="{settings.images.listWidth}" height="{settings.images.listHeight}"
+                                     loading="lazy" decoding="async"/>
+                        </f:if>
+                        <span class="ms-gallery-list__title">{album.title}</span>
+                        <span class="ms-gallery-list__count"><f:translate key="list.images" extensionName="MsGallery" arguments="{0: '{album.images -> f:count()}'}"/></span>
+                    </f:link.action>
+                </li>
+            </f:for>
+        </ul>
+    </f:then>
+    <f:else>
+        <p class="ms-gallery-empty"><f:translate key="list.empty" extensionName="MsGallery"/></p>
+    </f:else>
+</f:if>
+</html>

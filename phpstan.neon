@@ -1,0 +1,26 @@
+includes:
+	- phar://phpstan.phar/conf/bleedingEdge.neon
+
+parameters:
+    level: max
+    phpVersion: 80300
+    paths:
+       - Classes
+       - Tests/Unit
+
+    checkImplicitMixed: true
+    checkBenevolentUnionTypes: true
+    checkUninitializedProperties: true
+    checkMissingCallableSignature: true
+    checkTooWideReturnTypesInProtectedAndPublicMethods: true
+    reportAnyTypeWideningInVarTag: true
+
+    shipmonkRules:
+        allowComparingOnlyComparableTypes:
+            enabled: false
+        forbidCheckedExceptionInCallable:
+            enabled: false
+        uselessPrivatePropertyDefaultValue:
+            enabled: false
+        forbidUnusedMatchResult:
+            enabled: false

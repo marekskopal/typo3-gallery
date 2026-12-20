@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+	<file source-language="en" target-language="cs" datatype="plaintext" original="EXT:ms_gallery/Resources/Private/Language/locallang_db.xlf" date="2026-12-20T00:00:00Z" product-name="ms_gallery">
+		<header/>
+		<body>
+			<trans-unit id="plugin.gallery.title" approved="yes">
+				<source>Gallery</source>
+				<target>Galerie</target>
+			</trans-unit>
+			<trans-unit id="plugin.gallery.description" approved="yes">
+				<source>Photo albums with a lightbox</source>
+				<target>Fotoalba s prohlížečem obrázků</target>
+			</trans-unit>
+			<trans-unit id="tx_msgallery_domain_model_album" approved="yes">
+				<source>Album</source>
+				<target>Album</target>
+			</trans-unit>
+			<trans-unit id="tx_msgallery_domain_model_album.title" approved="yes">
+				<source>Title</source>
+				<target>Název</target>
+			</trans-unit>
+			<trans-unit id="tx_msgallery_domain_model_album.slug" approved="yes">
+				<source>URL segment</source>
+				<target>URL segment</target>
+			</trans-unit>
+			<trans-unit id="tx_msgallery_domain_model_album.description" approved="yes">
+				<source>Description</source>
+				<target>Popis</target>
+			</trans-unit>
+			<trans-unit id="tx_msgallery_domain_model_album.images" approved="yes">
+				<source>Images</source>
+				<target>Obrázky</target>
+			</trans-unit>
+			<trans-unit id="flexform.sheet_general" approved="yes">
+				<source>General</source>
+				<target>Hlavní</target>
+			</trans-unit>
+			<trans-unit id="flexform.show_album_uid" approved="yes">
+				<source>Show album</source>
+				<target>Zobrazit album</target>
+			</trans-unit>
+			<trans-unit id="flexform.show_album_uid.description" approved="yes">
+				<source>When set, the plugin shows this album instead of the album list.</source>
+				<target>Je-li vyplněno, plugin místo seznamu alb zobrazí toto album.</target>
+			</trans-unit>
+			<trans-unit id="flexform.list_sort_field" approved="yes">
+				<source>Sort by</source>
+				<target>Řadit dle</target>
+			</trans-unit>
+			<trans-unit id="flexform.list_sort_field.sorting" approved="yes">
+				<source>Manual order</source>
+				<target>Pořadí</target>
+			</trans-unit>
+			<trans-unit id="flexform.list_sort_field.uid" approved="yes">
+				<source>ID</source>
+				<target>ID</target>
+			</trans-unit>
+			<trans-unit id="flexform.list_sort_field.title" approved="yes">
+				<source>Title</source>
+				<target>Názvu</target>
+			</trans-unit>
+			<trans-unit id="flexform.list_sort_field.crdate" approved="yes">
+				<source>Creation date</source>
+				<target>Data vytvoření</target>
+			</trans-unit>
+			<trans-unit id="flexform.list_sort_dir" approved="yes">
+				<source>Sort direction</source>
+				<target>Směr řazení</target>
+			</trans-unit>
+			<trans-unit id="flexform.list_sort_dir.asc" approved="yes">
+				<source>Ascending</source>
+				<target>Vzestupně</target>
+			</trans-unit>
+			<trans-unit id="flexform.list_sort_dir.desc" approved="yes">
+				<source>Descending</source>
+				<target>Sestupně</target>
+			</trans-unit>
+			<trans-unit id="upgrade.slug.title" approved="yes">
+				<source>Gallery: fill album URL segments</source>
+				<target>Galerie: doplnit URL segmenty alb</target>
+			</trans-unit>
+			<trans-unit id="upgrade.slug.description" approved="yes">
+				<source>Generates the slug field of albums that do not have one yet.</source>
+				<target>Vygeneruje slug albům, která ho ještě nemají.</target>
+			</trans-unit>
+		</body>
+	</file>
+</xliff>

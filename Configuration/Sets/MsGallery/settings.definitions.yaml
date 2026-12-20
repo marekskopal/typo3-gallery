@@ -1,0 +1,90 @@
+categories:
+  msgallery: ~
+  msgallery.images: { parent: msgallery }
+  msgallery.lightbox: { parent: msgallery }
+
+settings:
+  msgallery.storagePid:
+    default: ''
+    type: string
+    category: msgallery
+  msgallery.images.listWidth:
+    default: '400c'
+    type: string
+    category: msgallery.images
+  msgallery.images.listHeight:
+    default: '300c'
+    type: string
+    category: msgallery.images
+  msgallery.images.thumbnailWidth:
+    default: '360'
+    type: string
+    category: msgallery.images
+  msgallery.images.thumbnailHeight:
+    default: '450c'
+    type: string
+    category: msgallery.images
+  msgallery.images.lightboxWidth:
+    default: '1920m'
+    type: string
+    category: msgallery.images
+  msgallery.images.lightboxHeight:
+    default: '1080m'
+    type: string
+    category: msgallery.images
+  msgallery.lightbox.speed:
+    default: 400
+    type: int
+    category: msgallery.lightbox
+  msgallery.lightbox.loop:
+    default: true
+    type: bool
+    category: msgallery.lightbox
+  msgallery.lightbox.counter:
+    default: true
+    type: bool
+    category: msgallery.lightbox
+  msgallery.lightbox.download:
+    default: true
+    type: bool
+    category: msgallery.lightbox
+  msgallery.lightbox.thumbnails:
+    default: true
+    type: bool
+    category: msgallery.lightbox
+  msgallery.lightbox.thumbnailsVisible:
+    default: false
+    type: bool
+    category: msgallery.lightbox
+  msgallery.lightbox.zoom:
+    default: true
+    type: bool
+    category: msgallery.lightbox
+  msgallery.lightbox.fullscreen:
+    default: true
+    type: bool
+    category: msgallery.lightbox
+  msgallery.lightbox.autoplay:
+    default: true
+    type: bool
+    category: msgallery.lightbox
+  msgallery.lightbox.autoplayInterval:
+    default: 5000
+    type: int
+    category: msgallery.lightbox
+  msgallery.lightbox.rotate:
+    default: true
+    type: bool
+    category: msgallery.lightbox
+  msgallery.lightbox.hash:
+    default: true
+    type: bool
+    category: msgallery.lightbox
+  msgallery.lightbox.mousewheel:
+    default: true
+    type: bool
+    category: msgallery.lightbox
+  msgallery.lightbox.hideBarsDelay:
+    default: 6000
+    type: int
+    category: msgallery.lightbox

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+	<file source-language="en" datatype="plaintext" original="EXT:ms_gallery/Resources/Private/Language/locallang.xlf" date="2026-12-20T00:00:00Z" product-name="ms_gallery">
+		<header/>
+		<body>
+			<trans-unit id="list.empty">
+				<source>No albums yet.</source>
+			</trans-unit>
+			<trans-unit id="list.images">
+				<source>Photos: %d</source>
+			</trans-unit>
+			<trans-unit id="show.back">
+				<source>Back to albums</source>
+			</trans-unit>
+			<trans-unit id="show.empty">
+				<source>This album has no photos yet.</source>
+			</trans-unit>
+		</body>
+	</file>
+</xliff>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+	<file source-language="en" target-language="cs" datatype="plaintext" original="EXT:ms_gallery/Resources/Private/Language/locallang.xlf" date="2026-12-20T00:00:00Z" product-name="ms_gallery">
+		<header/>
+		<body>
+			<trans-unit id="list.empty" approved="yes">
+				<source>No albums yet.</source>
+				<target>Zatím zde nejsou žádná alba.</target>
+			</trans-unit>
+			<trans-unit id="list.images" approved="yes">
+				<source>Photos: %d</source>
+				<target>Fotografií: %d</target>
+			</trans-unit>
+			<trans-unit id="show.back" approved="yes">
+				<source>Back to albums</source>
+				<target>Zpět na alba</target>
+			</trans-unit>
+			<trans-unit id="show.empty" approved="yes">
+				<source>This album has no photos yet.</source>
+				<target>Album zatím neobsahuje žádné fotografie.</target>
+			</trans-unit>
+		</body>
+	</file>
+</xliff>

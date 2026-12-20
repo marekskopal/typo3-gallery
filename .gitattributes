@@ -1,0 +1,15 @@
+# Exclude from composer archive / git export
+/.editorconfig export-ignore
+/.gitattributes export-ignore
+/.gitignore export-ignore
+/.github export-ignore
+/CLAUDE.md export-ignore
+/Tests export-ignore
+/eslint.config.js export-ignore
+/package.json export-ignore
+/phpcs.xml export-ignore
+/phpstan.neon export-ignore
+/phpunit.xml export-ignore
+/playwright.config.js export-ignore
+/ruleset.xml export-ignore
+/vitest.config.js export-ignore

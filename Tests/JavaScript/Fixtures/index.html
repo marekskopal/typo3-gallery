@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ms-lightbox fixture</title>
+    <link rel="stylesheet" href="../../../Resources/Public/Css/ms-gallery.css">
+    <link rel="stylesheet" href="../../../Resources/Public/Css/ms-lightbox.css">
+</head>
+<body>
+    <h1>Album</h1>
+    <div class="ms-gallery-grid" id="album" data-ms-lightbox='{"speed":200,"hideBarsDelay":0}' data-ms-lightbox-id="album-1">
+        <a class="ms-gallery-grid__item" href="images/1.svg" title="First image" data-ms-lightbox-item data-download-url="images/1.svg"><img class="ms-gallery-grid__image" src="images/1.svg" alt="One" width="360" height="225"></a>
+        <a class="ms-gallery-grid__item" href="images/2.svg" title="Second image" data-ms-lightbox-item><img class="ms-gallery-grid__image" src="images/2.svg" alt="Two" width="360" height="225"></a>
+        <a class="ms-gallery-grid__item" href="images/3.svg" data-ms-lightbox-item><img class="ms-gallery-grid__image" src="images/3.svg" alt="Three (portrait)" width="360" height="225"></a>
+        <a class="ms-gallery-grid__item" href="images/4.svg" title="&lt;img src=x onerror=alert(1)&gt;" data-ms-lightbox-item><img class="ms-gallery-grid__image" src="images/4.svg" alt="" width="360" height="225"></a>
+    </div>
+
+    <h2>News detail (loose links)</h2>
+    <div class="news-img-wrap">
+        <a href="images/5.svg" class="ms-lightbox-item" rel="ms-lightbox" title="News five"><img src="images/5.svg" alt="" width="200" height="125"></a>
+        <a href="images/6.svg" class="ms-lightbox-item" rel="ms-lightbox" title="News six"><img src="images/6.svg" alt="" width="200" height="125"></a>
+    </div>
+
+    <p><a href="javascript:alert(1)" class="ms-lightbox-item" rel="unsafe" id="unsafe">Unsafe link</a></p>
+
+    <script src="../../../Resources/Public/JavaScript/ms-lightbox.js" defer></script>
+</body>
+</html>

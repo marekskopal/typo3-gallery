@@ -1,0 +1,73 @@
+{
+    "name": "marekskopal/typo3-gallery",
+    "type": "typo3-cms-extension",
+    "description": "Gallery - Photo albums with a dependency-free lightbox for TYPO3 CMS",
+    "keywords": [
+        "TYPO3",
+        "typo3-extension",
+        "gallery",
+        "album",
+        "lightbox",
+        "photo"
+    ],
+    "homepage": "https://github.com/marekskopal/typo3-gallery",
+    "authors": [
+        {
+            "name": "Marek Skopal",
+            "email": "skopal.marek@gmail.com",
+            "role": "Developer",
+            "homepage": "https://marekskopal.com"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/marekskopal/typo3-gallery/issues",
+        "source": "https://github.com/marekskopal/typo3-gallery"
+    },
+    "license": ["GPL-2.0-or-later"],
+    "require": {
+        "php": ">=8.3",
+        "typo3/cms-core": "^14.3",
+        "typo3/cms-extbase": "^14.3",
+        "typo3/cms-fluid": "^14.3",
+        "typo3/cms-frontend": "^14.3"
+    },
+    "require-dev": {
+        "dg/bypass-finals": "^1.11",
+        "phpstan/extension-installer": "^1.4",
+        "phpstan/phpstan": "^2.4",
+        "phpstan/phpstan-deprecation-rules": "^2.0.5",
+        "phpstan/phpstan-phpunit": "^2.1",
+        "phpunit/phpunit": "^12.5",
+        "shipmonk/phpstan-rules": "^4.4",
+        "slevomat/coding-standard": "^8.32"
+    },
+    "autoload": {
+        "psr-4": {
+            "MarekSkopal\\MsGallery\\": "Classes/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "MarekSkopal\\MsGallery\\Tests\\": "Tests/"
+        }
+    },
+    "extra": {
+        "typo3/cms": {
+            "extension-key": "ms_gallery",
+            "version": "1.0.0"
+        }
+    },
+    "config": {
+        "platform": {
+            "php": "8.3"
+        },
+        "sort-packages": true,
+        "allow-plugins": {
+            "dealerdirect/phpcodesniffer-composer-installer": true,
+            "php-http/discovery": true,
+            "phpstan/extension-installer": true,
+            "typo3/class-alias-loader": true,
+            "typo3/cms-composer-installers": true
+        }
+    }
+}

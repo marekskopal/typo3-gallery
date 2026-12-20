@@ -1,0 +1,64 @@
+name: Integration Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  integration:
+    name: Integration (PHP ${{ matrix.php }}, TYPO3 ${{ matrix.typo3 }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - php: '8.3'
+            typo3: '^14.3'
+          - php: '8.5'
+            typo3: '^14.3'
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: ${{ matrix.php }}
+          extensions: pdo_sqlite, intl, gd, zip, fileinfo, mbstring
+          coverage: none
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Install system tools
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends imagemagick sqlite3
+
+      - name: Set up TYPO3 project
+        env:
+          TYPO3_PROJECT_PATH: /tmp/typo3-project
+          TYPO3_VERSION: ${{ matrix.typo3 }}
+          EXTENSION_PATH: ${{ github.workspace }}
+        run: bash Tests/Integration/setup-typo3.sh
+
+      - name: Start web server
+        run: |
+          php -S 127.0.0.1:8765 -t /tmp/typo3-project/public /tmp/typo3-project/router.php > /tmp/php-server.log 2>&1 &
+          sleep 2
+
+      - name: Check the frontend
+        run: bash Tests/Integration/run-tests.sh
+
+      - name: Lightbox in the TYPO3 frontend
+        env:
+          TYPO3_BASE_URL: http://127.0.0.1:8765
+        run: |
+          npm install --no-audit --no-fund
+          npx playwright install --with-deps chromium
+          npx playwright test Tests/JavaScript/E2E/typo3.spec.js --project=chromium
+
+      - name: Server log
+        if: failure()
+        run: cat /tmp/php-server.log

@@ -1,0 +1,82 @@
+/* Album list and album grid of EXT:ms_gallery. Override the custom properties in your site CSS. */
+
+.ms-gallery-list,
+.ms-gallery-grid {
+    --ms-gallery-columns: 3;
+    --ms-gallery-gap: 1rem;
+    --ms-gallery-min-width: 14rem;
+}
+
+.ms-gallery-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(var(--ms-gallery-min-width), 1fr));
+    gap: var(--ms-gallery-gap);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.ms-gallery-list__link {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    color: inherit;
+    text-decoration: none;
+}
+
+.ms-gallery-list__cover {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+.ms-gallery-list__title {
+    font-weight: 600;
+}
+
+.ms-gallery-list__link:hover .ms-gallery-list__title,
+.ms-gallery-list__link:focus-visible .ms-gallery-list__title {
+    text-decoration: underline;
+}
+
+.ms-gallery-list__count {
+    font-size: 0.875em;
+    opacity: 0.7;
+}
+
+.ms-gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--ms-gallery-gap);
+}
+
+@media (min-width: 48rem) {
+    .ms-gallery-grid {
+        grid-template-columns: repeat(var(--ms-gallery-columns), 1fr);
+    }
+}
+
+.ms-gallery-grid__item {
+    display: block;
+    overflow: hidden;
+}
+
+.ms-gallery-grid__image {
+    display: block;
+    width: 100%;
+    height: auto;
+    transition: transform 0.3s ease;
+}
+
+.ms-gallery-grid__item:hover .ms-gallery-grid__image,
+.ms-gallery-grid__item:focus-visible .ms-gallery-grid__image {
+    transform: scale(1.04);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .ms-gallery-grid__image {
+        transition: none;
+    }
+}

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+	<file source-language="en" datatype="plaintext" original="EXT:ms_gallery/Resources/Private/Language/locallang_db.xlf" date="2026-12-20T00:00:00Z" product-name="ms_gallery">
+		<header/>
+		<body>
+			<trans-unit id="plugin.gallery.title">
+				<source>Gallery</source>
+			</trans-unit>
+			<trans-unit id="plugin.gallery.description">
+				<source>Photo albums with a lightbox</source>
+			</trans-unit>
+			<trans-unit id="tx_msgallery_domain_model_album">
+				<source>Album</source>
+			</trans-unit>
+			<trans-unit id="tx_msgallery_domain_model_album.title">
+				<source>Title</source>
+			</trans-unit>
+			<trans-unit id="tx_msgallery_domain_model_album.slug">
+				<source>URL segment</source>
+			</trans-unit>
+			<trans-unit id="tx_msgallery_domain_model_album.description">
+				<source>Description</source>
+			</trans-unit>
+			<trans-unit id="tx_msgallery_domain_model_album.images">
+				<source>Images</source>
+			</trans-unit>
+			<trans-unit id="flexform.sheet_general">
+				<source>General</source>
+			</trans-unit>
+			<trans-unit id="flexform.show_album_uid">
+				<source>Show album</source>
+			</trans-unit>
+			<trans-unit id="flexform.show_album_uid.description">
+				<source>When set, the plugin shows this album instead of the album list.</source>
+			</trans-unit>
+			<trans-unit id="flexform.list_sort_field">
+				<source>Sort by</source>
+			</trans-unit>
+			<trans-unit id="flexform.list_sort_field.sorting">
+				<source>Manual order</source>
+			</trans-unit>
+			<trans-unit id="flexform.list_sort_field.uid">
+				<source>ID</source>
+			</trans-unit>
+			<trans-unit id="flexform.list_sort_field.title">
+				<source>Title</source>
+			</trans-unit>
+			<trans-unit id="flexform.list_sort_field.crdate">
+				<source>Creation date</source>
+			</trans-unit>
+			<trans-unit id="flexform.list_sort_dir">
+				<source>Sort direction</source>
+			</trans-unit>
+			<trans-unit id="flexform.list_sort_dir.asc">
+				<source>Ascending</source>
+			</trans-unit>
+			<trans-unit id="flexform.list_sort_dir.desc">
+				<source>Descending</source>
+			</trans-unit>
+			<trans-unit id="upgrade.slug.title">
+				<source>Gallery: fill album URL segments</source>
+			</trans-unit>
+			<trans-unit id="upgrade.slug.description">
+				<source>Generates the slug field of albums that do not have one yet.</source>
+			</trans-unit>
+		</body>
+	</file>
+</xliff>

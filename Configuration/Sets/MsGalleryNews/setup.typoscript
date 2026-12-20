@@ -1,0 +1,21 @@
+# Opens the images of a news detail (EXT:news) in the gallery lightbox.
+# Images linked with the class "ms-lightbox-item" are grouped by their closest
+# [data-ms-lightbox] container, or into one gallery per page when there is none.
+
+plugin.tx_news.settings.detail.media.image.lightbox {
+    enabled = 1
+    width = {$msgallery.images.lightboxWidth}
+    height = {$msgallery.images.lightboxHeight}
+    class = ms-lightbox-item
+    rel = ms-lightbox
+}
+
+page.includeCSS.msLightbox = EXT:ms_gallery/Resources/Public/Css/ms-lightbox.css
+
+page.includeJSFooter.msLightbox = EXT:ms_gallery/Resources/Public/JavaScript/ms-lightbox.js
+page.includeJSFooter.msLightbox.defer = 1
+
+page.footerData.1730 = TEXT
+page.footerData.1730.value (
+<script type="application/json" data-ms-lightbox-defaults>{"speed":"{$msgallery.lightbox.speed}","loop":"{$msgallery.lightbox.loop}","counter":"{$msgallery.lightbox.counter}","download":"{$msgallery.lightbox.download}","thumbnails":"{$msgallery.lightbox.thumbnails}","thumbnailsVisible":"{$msgallery.lightbox.thumbnailsVisible}","zoom":"{$msgallery.lightbox.zoom}","fullscreen":"{$msgallery.lightbox.fullscreen}","autoplay":"{$msgallery.lightbox.autoplay}","autoplayInterval":"{$msgallery.lightbox.autoplayInterval}","rotate":"{$msgallery.lightbox.rotate}","hash":"{$msgallery.lightbox.hash}","mousewheel":"{$msgallery.lightbox.mousewheel}","hideBarsDelay":"{$msgallery.lightbox.hideBarsDelay}"}</script>
+)

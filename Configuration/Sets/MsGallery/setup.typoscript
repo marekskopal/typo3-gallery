@@ -1,0 +1,47 @@
+plugin.tx_msgallery {
+    view {
+        templateRootPaths.0 = EXT:ms_gallery/Resources/Private/Templates/
+        partialRootPaths.0 = EXT:ms_gallery/Resources/Private/Partials/
+        layoutRootPaths.0 = EXT:ms_gallery/Resources/Private/Layouts/
+    }
+
+    persistence {
+        storagePid = {$msgallery.storagePid}
+    }
+
+    features {
+        skipDefaultArguments = 1
+    }
+
+    mvc {
+        showPageNotFoundIfTargetNotFoundException = 1
+    }
+
+    settings {
+        images {
+            listWidth = {$msgallery.images.listWidth}
+            listHeight = {$msgallery.images.listHeight}
+            thumbnailWidth = {$msgallery.images.thumbnailWidth}
+            thumbnailHeight = {$msgallery.images.thumbnailHeight}
+            lightboxWidth = {$msgallery.images.lightboxWidth}
+            lightboxHeight = {$msgallery.images.lightboxHeight}
+        }
+
+        lightbox {
+            speed = {$msgallery.lightbox.speed}
+            loop = {$msgallery.lightbox.loop}
+            counter = {$msgallery.lightbox.counter}
+            download = {$msgallery.lightbox.download}
+            thumbnails = {$msgallery.lightbox.thumbnails}
+            thumbnailsVisible = {$msgallery.lightbox.thumbnailsVisible}
+            zoom = {$msgallery.lightbox.zoom}
+            fullscreen = {$msgallery.lightbox.fullscreen}
+            autoplay = {$msgallery.lightbox.autoplay}
+            autoplayInterval = {$msgallery.lightbox.autoplayInterval}
+            rotate = {$msgallery.lightbox.rotate}
+            hash = {$msgallery.lightbox.hash}
+            mousewheel = {$msgallery.lightbox.mousewheel}
+            hideBarsDelay = {$msgallery.lightbox.hideBarsDelay}
+        }
+    }
+}

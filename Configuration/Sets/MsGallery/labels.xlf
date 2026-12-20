@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+	<file source-language="en" datatype="plaintext" original="EXT:ms_gallery/Configuration/Sets/MsGallery/labels.xlf" date="2026-12-20T00:00:00Z" product-name="ms_gallery">
+		<header/>
+		<body>
+			<trans-unit id="label">
+				<source>Gallery</source>
+			</trans-unit>
+			<trans-unit id="categories.msgallery">
+				<source>Gallery</source>
+			</trans-unit>
+			<trans-unit id="categories.msgallery.images">
+				<source>Image sizes</source>
+			</trans-unit>
+			<trans-unit id="categories.msgallery.lightbox">
+				<source>Lightbox</source>
+			</trans-unit>
+			<trans-unit id="settings.msgallery.storagePid">
+				<source>Default storage page</source>
+			</trans-unit>
+			<trans-unit id="settings.description.msgallery.storagePid">
+				<source>Comma separated page IDs with album records, used when the plugin has no record storage page set.</source>
+			</trans-unit>
+			<trans-unit id="settings.msgallery.images.listWidth">
+				<source>Album list: cover width</source>
+			</trans-unit>
+			<trans-unit id="settings.msgallery.images.listHeight">
+				<source>Album list: cover height</source>
+			</trans-unit>
+			<trans-unit id="settings.msgallery.images.thumbnailWidth">
+				<source>Album: thumbnail width</source>
+			</trans-unit>
+			<trans-unit id="settings.msgallery.images.thumbnailHeight">
+				<source>Album: thumbnail height</source>
+			</trans-unit>
+			<trans-unit id="settings.description.msgallery.images.thumbnailHeight">
+				<source>TYPO3 image dimension, e.g. 450c to crop or 450m for a maximum.</source>
+			</trans-unit>
+			<trans-unit id="settings.msgallery.images.lightboxWidth">
+				<source>Lightbox: image width</source>
+			</trans-unit>
+			<trans-unit id="settings.msgallery.images.lightboxHeight">
+				<source>Lightbox: image height</source>
+			</trans-unit>
+			<trans-unit id="settings.msgallery.lightbox.speed">
+				<source>Slide transition duration (ms)</source>
+			</trans-unit>
+			<trans-unit id="settings.msgallery.lightbox.loop">
+				<source>Loop from the last image to the first</source>
+			</trans-unit>
+			<trans-unit id="settings.msgallery.lightbox.counter">
+				<source>Show image counter</source>
+			</trans-unit>
+			<trans-unit id="settings.msgallery.lightbox.download">
+				<source>Show download button</source>
+			</trans-unit>
+			<trans-unit id="settings.msgallery.lightbox.thumbnails">
+				<source>Enable thumbnail strip</source>
+			</trans-unit>
+			<trans-unit id="settings.msgallery.lightbox.thumbnailsVisible">
+				<source>Show thumbnail strip when the lightbox opens</source>
+			</trans-unit>
+			<trans-unit id="settings.msgallery.lightbox.zoom">
+				<source>Enable zoom</source>
+			</trans-unit>
+			<trans-unit id="settings.msgallery.lightbox.fullscreen">
+				<source>Enable fullscreen button</source>
+			</trans-unit>
+			<trans-unit id="settings.msgallery.lightbox.autoplay">
+				<source>Enable slideshow button</source>
+			</trans-unit>
+			<trans-unit id="settings.msgallery.lightbox.autoplayInterval">
+				<source>Slideshow interval (ms)</source>
+			</trans-unit>
+			<trans-unit id="settings.msgallery.lightbox.rotate">
+				<source>Enable rotate and flip buttons</source>
+			</trans-unit>
+			<trans-unit id="settings.msgallery.lightbox.hash">
+				<source>Link to the open image in the URL hash</source>
+			</trans-unit>
+			<trans-unit id="settings.msgallery.lightbox.mousewheel">
+				<source>Navigate with the mouse wheel</source>
+			</trans-unit>
+			<trans-unit id="settings.msgallery.lightbox.hideBarsDelay">
+				<source>Hide toolbars after inactivity (ms, 0 = never)</source>
+			</trans-unit>
+		</body>
+	</file>
+</xliff>

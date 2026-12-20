@@ -1,0 +1,11 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers" data-namespace-typo3-fluid="true">
+<a class="ms-gallery-grid__item"
+   href="{f:uri.image(image: image, width: settings.images.lightboxWidth, height: settings.images.lightboxHeight)}"
+   title="{image.originalResource.title}"
+   data-ms-lightbox-item=""
+   data-download-url="{image.originalResource.publicUrl}">
+    <f:image class="ms-gallery-grid__image" image="{image}" alt="{image.originalResource.alternative}"
+             width="{settings.images.thumbnailWidth}" height="{settings.images.thumbnailHeight}"
+             loading="lazy" decoding="async"/>
+</a>
+</html>

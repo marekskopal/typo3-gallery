@@ -1,0 +1,34 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers" data-namespace-typo3-fluid="true">
+<f:asset.css identifier="msGallery" href="EXT:ms_gallery/Resources/Public/Css/ms-gallery.css"/>
+<f:asset.css identifier="msLightbox" href="EXT:ms_gallery/Resources/Public/Css/ms-lightbox.css"/>
+<f:asset.script identifier="msLightbox" src="EXT:ms_gallery/Resources/Public/JavaScript/ms-lightbox.js" defer="1"/>
+
+<f:if condition="{album}">
+    <div class="ms-gallery-album">
+        <h2 class="ms-gallery-album__title">{album.title}</h2>
+
+        <f:if condition="{album.description}">
+            <div class="ms-gallery-album__description"><f:format.html>{album.description}</f:format.html></div>
+        </f:if>
+
+        <f:if condition="{album.images}">
+            <f:then>
+                <div class="ms-gallery-grid" data-ms-lightbox="{lightboxOptions -> f:format.json()}" data-ms-lightbox-id="album-{album.uid}">
+                    <f:for each="{album.images}" as="image">
+                        <f:render partial="Album/Image" arguments="{image: image, settings: settings}"/>
+                    </f:for>
+                </div>
+            </f:then>
+            <f:else>
+                <p class="ms-gallery-empty"><f:translate key="show.empty" extensionName="MsGallery"/></p>
+            </f:else>
+        </f:if>
+
+        <f:if condition="!{isFixedAlbum}">
+            <p class="ms-gallery-album__back">
+                <f:link.action action="list"><f:translate key="show.back" extensionName="MsGallery"/></f:link.action>
+            </p>
+        </f:if>
+    </div>
+</f:if>
+</html>
