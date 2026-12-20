@@ -27,6 +27,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/), and this
 - The "Show album" plugin option selects an album record (it used to offer pages) and now actually shows it.
 
 ### Fixed
+- A boolean site setting set to false reaches the news lightbox as an empty string and is now read as false.
 - Album pages work again on TYPO3 13/14 (the controller relied on removed `@inject` annotations).
 - Album descriptions are rendered (typo in the template).
 - An unknown album answers with the 404 page instead of an exception.

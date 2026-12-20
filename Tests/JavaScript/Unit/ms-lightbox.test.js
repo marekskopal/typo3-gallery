@@ -76,13 +76,16 @@ describe('initialisation', () => {
 
     it('coerces options from the data attribute and global defaults', () => {
         render(`
-            <script type="application/json" data-ms-lightbox-defaults>{"loop":"0","speed":"250","zoom":"false"}</script>
+            <script type="application/json" data-ms-lightbox-defaults>{"loop":"0","speed":"250","zoom":"false","hash":"","galleryId":""}</script>
             <div id="c" data-ms-lightbox='{"zoom":1,"autoplayInterval":"abc"}'><a href="/a.jpg" data-ms-lightbox-item></a></div>`);
         const { options } = MsLightbox.get(document.getElementById('c'));
         expect(options.loop).toBe(false);
         expect(options.speed).toBe(250);
         expect(options.zoom).toBe(true);
         expect(options.autoplayInterval).toBe(5000);
+        // An empty string is how TypoScript renders a false site setting.
+        expect(options.hash).toBe(false);
+        expect(options.galleryId).toBe('');
     });
 
     it('ignores invalid JSON', () => {

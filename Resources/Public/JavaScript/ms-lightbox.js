@@ -163,7 +163,8 @@
             if (['1', 'true', 'yes', 'on'].includes(normalized)) {
                 return true;
             }
-            if (['0', 'false', 'no', 'off'].includes(normalized)) {
+            // TypoScript renders a false site setting as an empty string.
+            if (['', '0', 'false', 'no', 'off'].includes(normalized)) {
                 return false;
             }
         }
@@ -211,21 +212,22 @@
         for (const [key, fallback] of Object.entries(DEFAULTS)) {
             let value = fallback;
             for (const source of sources) {
-                if (!source || !(key in source) || source[key] === null || source[key] === '') {
+                const raw = source ? source[key] : undefined;
+                if (raw === undefined || raw === null || (raw === '' && typeof fallback !== 'boolean')) {
                     continue;
                 }
                 if (key === 'labels') {
-                    if (typeof source.labels === 'object') {
-                        Object.assign(labels, source.labels);
+                    if (typeof raw === 'object') {
+                        Object.assign(labels, raw);
                     }
                     continue;
                 }
                 if (typeof fallback === 'boolean') {
-                    value = toBoolean(source[key], value);
+                    value = toBoolean(raw, value);
                 } else if (typeof fallback === 'number') {
-                    value = toNumber(source[key], value);
+                    value = toNumber(raw, value);
                 } else {
-                    value = String(source[key]);
+                    value = String(raw);
                 }
             }
             options[key] = key === 'labels' ? labels : value;
