@@ -4,6 +4,13 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/), and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Fixed
+- The extension manager's *Composer Support of Extensions* no longer reports "Extension Title missing": the
+  `ext_emconf.php` description now matches the `composer.json` description, which TYPO3 checks to be exactly
+  "<title> - <description>". A unit test keeps both files in step.
+
 ## [1.0.0] - 2026-12-21
 
 ### Added

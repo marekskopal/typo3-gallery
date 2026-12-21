@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 $EM_CONF[$_EXTKEY] = [
     'title' => 'Gallery',
-    'description' => 'Photo albums with a dependency-free lightbox',
+    'description' => 'Photo albums with a dependency-free lightbox for TYPO3 CMS',
     'category' => 'plugin',
     'author' => 'Marek Skopal',
     'author_email' => 'skopal.marek@gmail.com',
